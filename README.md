@@ -36,7 +36,3 @@ The notebooks cover essential data analysis concepts, from basic data manipulati
 - Jupyter Notebook
 - NumPy (indirectly)
 
-## ▶️ How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/repository-name.git
